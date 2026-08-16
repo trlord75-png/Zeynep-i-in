@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeynep ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffb6d5, #ffdce9, #fff5f8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: #5c1835;
+}
+
+.card {
+    width: 92%;
+    max-width: 430px;
+    max-height: 95vh;
+    overflow-y: auto;
+    background: rgba(255,255,255,0.93);
+    padding: 28px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(120,30,70,.25);
+    position: relative;
+    z-index: 2;
+}
+
+.heart {
+    font-size: 55px;
+    animation: heartbeat 1.3s infinite;
+}
+
+h1 {
+    margin: 8px 0;
+    color: #c2185b;
+    font-size: 34px;
+}
+
+.subtitle {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #633044;
+}
+
+.photo {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 22px;
+    margin: 18px 0;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+}
+
+.question {
+    font-size: 23px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.buttons {
+    height: 90px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    border: none;
+    border-radius: 999px;
+    padding: 15px 25px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#yes {
+    background: #d81b60;
+    color: white;
+    box-shadow: 0 8px 20px rgba(216,27,96,.3);
+}
+
+#no {
+    background: #eeeeee;
+    color: #555;
+    position: absolute;
+}
+
+#success {
+    display: none;
+    animation: appear .8s ease;
+}
+
+.love {
+    font-size: 23px;
+    color: #c2185b;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+.song-text {
+    margin-top: 20px;
+    font-size: 17px;
+    color: #633044;
+    font-weight: bold;
+}
+
+.music {
+    margin-top: 18px;
+    width: 100%;
+    height: 90px;
+    border: none;
+    border-radius: 18px;
+}
+
+.final-heart {
+    font-size: 65px;
+    margin: 15px 0;
+    animation: heartbeat 1.2s infinite;
+}
+
+.heart-fall {
+    position: fixed;
+    top: -30px;
+    font-size: 25px;
+    animation: fall linear forwards;
+    z-index: 10;
+    pointer-events: none;
+}
+
+@keyframes heartbeat {
+    0%,100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <!-- İLK EKRAN -->
+
+    <div id="firstScreen">
+
+        <div class="heart">❤️</div>
+
+        <h1>Zeynep</h1>
+
+        <div class="subtitle">
+
+            Sana söylemek istediğim birkaç şey var...
+
+            <br><br>
+
+            Bazen insan sevdiği kişiyi kırabiliyor.
+            Ben de seni kırdıysam gerçekten özür dilerim.
+
+            <br><br>
+
+            Ama bildiğim bir şey var:
+
+            <br>
+
+            <strong>Seni çok seviyorum.</strong> ❤️
+
+        </div>
+
+        <!-- FOTOĞRAFIN DOSYA ADI FOTO.PNG OLMALI -->
+
+        <img
+            src="foto.png"
+            class="photo"
+            alt="Bizim fotoğrafımız"
+        >
+
+        <div class="question">
+
+            Her şeyi geride bırakıp
+            <br>
+
+            barışalım mı? 🥺❤️
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="yes" onclick="yesClicked()">
+                Evet ❤️
+            </button>
+
+            <button id="no" onclick="noClicked()">
+                Hayır 🙈
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- EVET'E BASINCA SADECE BURASI GÖRÜNECEK -->
+
+    <div id="success">
+
+        <div class="final-heart">
+            ❤️
+        </div>
+
+        <h1>
+            Barıştık! 🥹
+        </h1>
+
+        <div class="love">
+
+            Güzel Kızım,
+
+            <br><br>
+
+            Seni çok seviyorum. ❤️
+
+            <br><br>
+
+            İyi ki varsın.
+
+            <br><br>
+
+            Bundan sonra birbirimizi kırmak yerine
+            birlikte daha çok gülelim. 🫶
+
+        </div>
+
+        <div class="song-text">
+
+            🎵 Bu şarkıyı sana hediye ediyorum... ❤️
+
+        </div>
+
+        <iframe
+            class="music"
+            src="https://www.youtube.com/embed/v7E70ox62wU"
+            title="Bizim şarkımız"
+            allow="autoplay; encrypted-media"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+</div>
+
+
+<script>
+
+let noCount = 0;
+
+
+/* HAYIR BUTONU KAÇIYOR */
+
+function noClicked() {
+
+    const no = document.getElementById("no");
+
+    noCount++;
+
+    const maxX = 130;
+    const maxY = 35;
+
+    const x =
+        Math.random() * (maxX * 2) - maxX;
+
+    const y =
+        Math.random() * (maxY * 2) - maxY;
+
+    no.style.transform =
+        "translate(" + x + "px, " + y + "px)";
+
+
+    const messages = [
+
+        "Emin misin? 🥺",
+
+        "Bir daha düşün... ❤️",
+
+        "Ama ben seni çok seviyorum 😭",
+
+        "Kalbim kırılır ama... 🥹",
+
+        "Hayır diyemezsin ki 🙈"
+
+    ];
+
+
+    no.innerText =
+        messages[
+            Math.min(
+                noCount - 1,
+                messages.length - 1
+            )
+        ];
+
+}
+
+
+/* EVET'E BASINCA */
+
+function yesClicked() {
+
+    /*
+       İLK EKRANI TAMAMEN GİZLE
+       Böylece önceki yazılar,
+       fotoğraf ve butonlar görünmeyecek.
+    */
+
+    document.getElementById("firstScreen").style.display =
+        "none";
+
+
+    /*
+       SADECE BARIŞMA EKRANINI GÖSTER
+    */
+
+    document.getElementById("success").style.display =
+        "block";
+
+
+    /*
+       KALP YAĞMURU
+    */
+
+    for (let i = 0; i < 70; i++) {
+
+        const heart =
+            document.createElement("div");
+
+
+        heart.className =
+            "heart-fall";
+
+
+        const symbols = [
+
+            "❤️",
+            "💕",
+            "💖",
+            "💗",
+            "💘",
+            "✨",
+            "🥰"
+
+        ];
+
+
+        heart.innerText =
+            symbols[
+                Math.floor(
+                    Math.random() * symbols.length
+                )
+            ];
+
+
+        heart.style.left =
+            Math.random() * 100 + "vw";
+
+
+        heart.style.animationDuration =
+            (2 + Math.random() * 3) + "s";
+
+
+        heart.style.animationDelay =
+            Math.random() * 1.5 + "s";
+
+
+        document.body.appendChild(heart);
+
+
+        setTimeout(() => {
+
+            heart.remove();
+
+        }, 6000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
